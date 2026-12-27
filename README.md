@@ -2,7 +2,7 @@
   <img src="images/banner.png" width="100%" alt="Lillian Ou, with the AARVO Design cat logo">
 </p>
 
-[AARVO Shop](https://www.aarvoshop.com.au) · [AARVO KIDS on YouTube](https://www.youtube.com/@AARVOKIDS) · [AARVO.AI on Threads](https://www.threads.com/@aarvo.ai)
+[AARVO Shop](https://www.aarvoshop.com.au) · [AARVO.AI on Threads](https://www.threads.com/@aarvo.ai)
 
 ## Work
 

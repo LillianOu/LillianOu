@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="images/banner.png" width="100%" alt="Lillian Ou, with the AARVO Design cat logo">
+  <img src="images/banner.png" width="100%" alt="AARVO, with the cat logo">
 </p>
 
-[AARVO Shop](https://www.aarvoshop.com.au) · [AARVO.AI on Threads](https://www.threads.com/@aarvo.ai)
+[AARVO.AI on Threads](https://www.threads.com/@aarvo.ai)
 
 ## Work
 

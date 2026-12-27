@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="images/banner.png" width="100%" alt="AARVO, with the cat logo">
-</p>
-
 [AARVO.AI on Threads](https://www.threads.com/@aarvo.ai)
 
 ## Work
